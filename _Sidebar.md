@@ -1,2 +1,1 @@
 - [Security](https://github.com/gcholette/cheatsheet/wiki/Security)
-  - [CTF](https://github.com/gcholette/cheatsheet/wiki/Security)
