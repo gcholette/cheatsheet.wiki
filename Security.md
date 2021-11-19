@@ -1,6 +1,7 @@
 # Security
 
 - [Lin Enum](https://github.com/rebootuser/LinEnum)
+- [Crypto Chef](https://gchq.github.io/CyberChef/)
 
 ### Quick Python HTTP server
 Will serve any file in directory
