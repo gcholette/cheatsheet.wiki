@@ -9,6 +9,11 @@ sudo -l
 sudo -u theuser <app>
 ```
 
+## Basic SQL injection
+```
+' OR name='test';--
+```
+
 ### Quick Python HTTP server
 Will serve any file in directory
 ```shell
