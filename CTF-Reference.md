@@ -10,7 +10,7 @@ sudo -l
 sudo -u theuser <app>
 ```
 
-## Basic SQL injection
+### Basic SQL injection
 ```
 ' OR name='test';--
 ```
