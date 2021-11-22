@@ -2,6 +2,7 @@
 
 - [Lin Enum](https://github.com/rebootuser/LinEnum)
 - [Crypto Chef](https://gchq.github.io/CyberChef/)
+- [RustScan](https://github.com/RustScan/RustScan)
 
 ### Sudo basic escalation
 ```
